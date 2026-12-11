@@ -1,6 +1,6 @@
 # Hedge followers under a block-switching leader
 
-Code for the project report *Showing That No-Regret Followers Reach an Empirical ε-CCE Despite a
+Code for the project report *Showing That No-Regret Followers Reach an Empirical CCE Despite a
 Non-Stationary, Block-Switching Leader* (Sakshum Sharma, University of Ottawa, December 2026).
 
 A non-learning **leader** holds one of 3 options for blocks of `H` rounds. Two coupled **followers**
