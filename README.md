@@ -1,7 +1,6 @@
 # Hedge learning agents and a block-switching agent
 
-Code for the project report *Showing That No-Regret Learners Reach an Empirical ε-CCE in a Repeated Game with a
-Block-Switching Agent* (Sakshum Sharma, University of Ottawa, December 2026).
+Code for the project report *No-Regret Learners Reach an Empirical ε-CCE in a Repeated Game * (Sakshum Sharma, University of Ottawa, December 2026).
 
 A non-learning **switching agent** holds one of 3 options for blocks of `H` rounds. Two coupled **learning agents**
 each run **Hedge** (full information) in a repeated, stateless, general-sum game. Each switch changes the learning
