@@ -1,0 +1,13 @@
+env,config,eps_T_final,direct_CCE_gap_mean,direct_CCE_gap_max_over_seeds,mean_switches
+Env 1 (hand-built 2x2),"Hedge, H=10",0.00137,0.00130,0.00373,835
+Env 1 (hand-built 2x2),"Hedge, H=100",0.00055,0.00085,0.00161,72
+Env 1 (hand-built 2x2),"Hedge, H=1000",0.00015,0.00016,0.00044,4
+Env 1 (hand-built 2x2),"Hedge, no switching",0.00005,0.00008,0.00019,0
+Env 1 (hand-built 2x2),"Random, H=100",0.20029,0.20062,0.20345,0
+Env 1 (hand-built 2x2),"Greedy FTL, H=100",0.00053,0.00052,0.00052,52
+Env 2 (stateless LBF),"Hedge, H=10",0.00025,0.00036,0.00092,1999
+Env 2 (stateless LBF),"Hedge, H=100",0.00025,0.00022,0.00061,199
+Env 2 (stateless LBF),"Hedge, H=1000",0.00022,0.00038,0.00079,19
+Env 2 (stateless LBF),"Hedge, no switching",0.00005,0.00007,0.00013,0
+Env 2 (stateless LBF),"Random, H=100",0.00095,0.00151,0.00403,199
+Env 2 (stateless LBF),"Greedy FTL, H=100",0.07537,0.07537,0.07537,199
