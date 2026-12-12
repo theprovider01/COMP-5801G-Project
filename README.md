@@ -77,4 +77,4 @@ results/             figures and summary.csv from the full run
   either one. Environment 1 has a unique equilibrium per option.
 * The "best fixed action in hindsight" line in the payoff figure is computed against Hedge's own play, so it is a
   fair comparator for Hedge only.
-* Two small hand-designed games, 10 seeds. See the report's conclusion for what the results do and do not show.
+* Two small hand-designed games, 10 seeds. See the report's conclusion for what the resultsr show.
